@@ -1,5 +1,5 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch
 torchvision
-ultralytics>=8.4
+ultralytics-opencv-headless>=8.4
 streamlit
